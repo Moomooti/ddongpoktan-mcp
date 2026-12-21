@@ -18,7 +18,7 @@
     "inspector": "npx @modelcontextprotocol/inspector --cli http://localhost:3000/mcp --transport http --method tools/list"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@modelcontextprotocol/sdk": "^1.32.3",
     "better-sqlite3": "^11.3.0",
     "express": "^4.22.3",
     "zod": "^4.6.7"
